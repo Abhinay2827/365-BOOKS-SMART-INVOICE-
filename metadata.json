@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 365Books",
+  "description": "India\u0027s first all-in-one Business Super App for startups and SMEs, covering invoicing, GST, taxation, lending, and investor connectivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
